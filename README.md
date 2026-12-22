@@ -1,6 +1,6 @@
-# XOxO API
+# XOxO Spring API
 
-This repository contains my JAX RS Java EE 8 REST API implementation for the Webservices training module.
+This repository contains my Spring Boot JDK 25 REST API implementation for the Spring boot training module.
 
 ## Getting Started
 
