@@ -16,7 +16,7 @@ mvn clean package
 
 3. Deploy to Payara5
 ```shell
-asadmin deploy target/tictactoe-ws-1.0.0.war
+asadmin deploy target/tictactoe-spring-1.0.0.war
 ```
 > Make sure your Payara5 instance is running `asadmin start-domain`
 
